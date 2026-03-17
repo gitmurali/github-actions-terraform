@@ -14,10 +14,10 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      AWS_REGION: 'us-east-1'
-      TF_VERSION: '1.4.0'
-      TFLINT_VERSION: '0.46.1'  # Updated to a more recent version
-      TFSEC_VERSION: '1.28.1'   # Updated to a more recent version
+      AWS_REGION: 'us-west-2'
+      TF_VERSION: '1.14.7'
+      TFLINT_VERSION: '0.61.0'  # Updated to a more recent version
+      TFSEC_VERSION: '1.28.14'   # Updated to a more recent version
 
     steps:
     - name: 'Checkout GitHub repository'

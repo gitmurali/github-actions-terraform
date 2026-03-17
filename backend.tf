@@ -1,7 +1,7 @@
 terraform {
   backend "s3" {
-    bucket         = "my-terraform-state-bobby"
-    region         = "us-east-1"
+    bucket         = "github-actions-balaji2353"
+    region         = "us-west-2"
     key            = "s3-github-actions/terraform.tfstate"
     encrypt = true
   }
